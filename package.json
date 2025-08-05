@@ -1,0 +1,62 @@
+{
+  "name": "farha-portfolio",
+  "version": "1.0.0",
+  "description": "A modern, responsive portfolio website for Farha - BTech student at MEA Engineering College",
+  "main": "index.html",
+  "scripts": {
+    "start": "python3 -m http.server 8000",
+    "dev": "netlify dev",
+    "serve": "npx serve .",
+    "build": "echo 'No build process required for static HTML/CSS/JS'",
+    "deploy": "netlify deploy --prod",
+    "preview": "netlify deploy",
+    "lint:css": "stylelint style.css",
+    "lint:js": "eslint script.js",
+    "format": "prettier --write *.html *.css *.js *.md",
+    "validate": "html-validate *.html"
+  },
+  "keywords": [
+    "portfolio",
+    "website",
+    "responsive",
+    "html",
+    "css",
+    "javascript",
+    "student",
+    "engineering",
+    "netlify"
+  ],
+  "author": {
+    "name": "Farha",
+    "email": "farha@example.com",
+    "url": "https://github.com/farha"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/farha/portfolio.git"
+  },
+  "bugs": {
+    "url": "https://github.com/farha/portfolio/issues"
+  },
+  "homepage": "https://farha-portfolio.netlify.app",
+  "devDependencies": {
+    "eslint": "^8.0.0",
+    "html-validate": "^7.0.0",
+    "netlify-cli": "^15.0.0",
+    "prettier": "^2.8.0",
+    "serve": "^14.0.0",
+    "stylelint": "^15.0.0",
+    "stylelint-config-standard": "^30.0.0"
+  },
+  "browserslist": [
+    "> 1%",
+    "last 2 versions",
+    "not dead"
+  ],
+  "engines": {
+    "node": ">=14.0.0",
+    "npm": ">=6.0.0"
+  }
+}
+
